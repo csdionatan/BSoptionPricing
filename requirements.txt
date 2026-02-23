@@ -1,0 +1,13 @@
+# Core UI and Framework
+streamlit>=1.30.0
+
+# Data Manipulation & Mathematics
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+
+# Data Visualization
+plotly>=5.18.0
+
+# (Opcional) Remova o '#' abaixo se você for implementar a conexão com o Supabase/PostgreSQL futuramente
+supabase>=2.3.0

@@ -1,0 +1,24 @@
+# IDEs e Editores
+.vscode/
+.idea/
+
+# Arquivos compilados do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes Virtuais (Virtualenvs)
+venv/
+env/
+.venv/
+
+# Segredos e Configurações Locais do Streamlit
+.streamlit/secrets.toml
+.env
+
+# Arquivos do Sistema Operacional (Mac/Windows)
+.DS_Store
+Thumbs.db
+
+# Notebooks do Jupyter (caso você crie arquivos temporários para testes)
+.ipynb_checkpoints
